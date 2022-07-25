@@ -1,12 +1,12 @@
 The Microsoft 365 Community blog uses Hugo, a static site generator.
 
-## 1. What is Hugo?
+## What is Hugo?
 
 If you're not familiar with the term: It's a tool that can generate a website by converting markdown files and combining them with a template. Using a static site generator means you don't need a Content Management System, a database or a webserver with all kinds of requirements. You can just write files in Markdown and host your files anywhere. Static sites load very fast, and it's a great experience writing content in easy-to learn Markdown.
 
 Now Markdown looks nice, but you never know for sure how it will be transformed without seeing it for yourself. If you want to know, you need to install and run Hugo locally.
 
-## 2. Installing Hugo on your PC
+## Installing Hugo on your PC
 
 To install Hugo you can follow the guidance in the [Hugo docs](https://gohugo.io/getting-started/installing/#quick-install). There are a few things to take note of:
 
@@ -33,7 +33,7 @@ hugo v0.100.2-d25cb2943fd94ecf781412aeff9682d5dc62e284+extended linux/amd64 Buil
 
 This string contains the version number and whether you've got the extended version: (look for the `+extended` string)
 
-## 3. Using our devcontainer
+## Using our devcontainer
 
 Installing Hugo on your system is OK if you don't mind. But maybe you have your own Hugo development going on, with separate versions of Hugo. Or maybe you don't like to install more programs, cluttering your system. It is possible to separate your contributions from the other stuff going on in your PC. This can be done using Docker. Using Docker is like running a VM on your PC, and being able to clean it up instantly if you're done. It's an advanced subject, but for the matter at hand you need three things:
 
@@ -49,7 +49,7 @@ The command will ask for a git URL, and you can copy/paste our git url there: `h
 
 This is a VERY condensed way to explain it. If you're interested in finding out a bit more, you can [read up on remote containers](https://code.visualstudio.com/docs/remote/containers) or follow the [tutorial](https://code.visualstudio.com/docs/remote/containers-tutorial).
 
-## 4. Running Hugo locally
+## Running Hugo locally
 
 Open a terminal in the root directory of your blog and run the following command:
 
@@ -64,5 +64,3 @@ What this will do is build the site and start a server that will allow you to vi
 ## Need help? Have questions?
 
 Contact us! We'll help in any way we can.
-
-_Sharing is Caring_ 

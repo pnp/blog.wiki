@@ -69,6 +69,8 @@ draft: true
 
 If there are only minor changes necessary, like formatting or obvious typos, we will apply them and publish. In case there is some more extensive work to do still, a maintainer will request changes and help you resolve any issue.
 
+## Run Hugo locally
+
 We also provide you with guidance on [How to run Hugo locally](How-to-run-Hugo-locally.md) - Special thanks to [Adam](https://twitter.com/Adam25858782) | @Adam25858782 for writing these!
 
 ### Guidance on formatting and how to write good instructions
