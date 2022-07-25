@@ -1,5 +1,3 @@
-# How to run this blog locally
-
 The Microsoft 365 Community blog uses Hugo, a static site generator.
 
 ## 1. What is Hugo?
