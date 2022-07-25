@@ -132,7 +132,7 @@ hugo server
 
 What this will do is build the site and start a server that will allow you to view the site using the URL `http://localhost:1313/blog/`. It will also configure a watcher, so any changes you make to md-files are instantly compiled. No need to hit F5 after, your browser window will be refreshed for you as well.
 
-![Running the blog locally](/images/running-blog-locally-terminal.jpg)
+![Running the blog locally](images/running-blog-locally-terminal.jpg)
 
 ## Guidance on formatting and how to write good instructions
 
