@@ -1,4 +1,4 @@
-This article provides an alphabetical reference for writing Markdown for the Microsoft 365 Community Blog (the Community Blog).
+This article provides an alphabetical reference for writing Markdown for the Microsoft 365 Community Blog
 
 [Markdown](https://daringfireball.net/projects/markdown/) is a lightweight markup language with plain text formatting syntax. The Community Blog supports [CommonMark](https://commonmark.org/) compliant Markdown parsed through the [Markdig](https://github.com/lunet-io/markdig) parsing engine. The Community Blog also supports custom Markdown extensions that provide richer content on the Community Blog site.
 
@@ -146,7 +146,6 @@ Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam nihil enim maxime 
 
 ---
 
-
 ## Alerts (Note, Tip, Important, Caution, Warning)
 
 Alerts are a Markdown extension to create block quotes that render on the Community Blog with colors and icons that indicate the significance of the content.
@@ -181,7 +180,6 @@ Dangerous certain consequences of an action.
 
 These alerts look like this on the Community Blog:
 ![Alerts preview](https://user-images.githubusercontent.com/13972467/157928930-b08f55f4-dc12-46d5-b637-ecbf67daa833.png)
-
 
 ## Angle brackets
 
@@ -218,13 +216,11 @@ The preceding example renders as follows:
 
 > This is a blockquote. It is usually rendered indented and with a different background color.
 
-
 ## Code snippets
 
 The Community Blog Markdown supports the placement of code snippets both inline in a sentence and as a separate "fenced" block between sentences. 
 
 Inline `code` is enclosed in backticks (\`).
-
 
 Code blocks should be delimited with three backticks (\`\`\`) before and after the code block. To automatically provide syntax highlighting, make sure to specify the language of the code block immediately after the opening \`\`\`.
 
@@ -335,7 +331,6 @@ The example above renders as:
     This sentence is indented four spaces.
 
     > This quote block is indented four spaces.
-
 
 ## Lists (Numbered, Bulleted)
 

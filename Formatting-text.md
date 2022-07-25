@@ -8,7 +8,7 @@ Follow these guidelines:
 
 - Use sentence-style capitalization most of the time. That means:
   - Capitalize the first word of a sentence, heading, title, UI label (such as the name of a button or checkbox), or standalone phrase.
-  - Capitalize proper nouns. 
+  - Capitalize proper nouns.
   - Use lowercase for everything else.
 - Always capitalize the first word of a new sentence. Rewrite sentences that start with a word that's always lowercase.
 - Don't use all uppercase for emphasis. (It's OK to use *italic* sparingly for emphasis.)
@@ -39,7 +39,7 @@ Titles of blog posts use sentence-style capitalization.
 - Can a search engine predict the World Cup winner?
 - Block party: Communities use Minecraft to create public spaces
 
-## instructions
+## Instructions
 
 ### Blades
 
@@ -143,14 +143,14 @@ Monospace. All lowercase, unless required by syntax
 
 #### Examples
 
-- To remove the `hidden` attribute from all files in a folder... 
-- Make sure to set the `alt` attribute for all images... 
+- To remove the `hidden` attribute from all files in a folder...
+- Make sure to set the `alt` attribute for all images...
 
 ### File name extension
 
 Monospace. All lowercase.
 
-Make sure to include the `.`. 
+Make sure to include the `.`.
 
 #### Examples
 
@@ -258,7 +258,6 @@ When instructing customers to enter a slash, include the spelled-out term (*back
 
 - Enter two backslashes (\\) ...
 
-
 ### Strings
 
 When referring to strings in code, a document, a website, or UI, use sentence-style capitalization unless the text you’re referring to is capitalized differently. Enclose in quotation marks.
@@ -334,4 +333,4 @@ Use window only as a generic term for an area on a PC screen where apps and cont
 
 ---
 
-This document is based on [the Microsoft style guide](https://docs.microsoft.com/en-us/style-guide/procedures-instructions/formatting-text-in-instructions)
+This document is based on [the Microsoft style guide](https://docs.microsoft.com/style-guide/procedures-instructions/formatting-text-in-instructions)
