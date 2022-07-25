@@ -116,7 +116,7 @@ Installing Hugo on your system is OK if you don't mind. But maybe you have your 
 
 Once you have them all installed and Docker running, open a new VS Code window, open the Command Palette using `Ctrl + Shift + P` and search for the command _Clone repository in Container Volume_:
 
-![clone in container volume](/images/clone-in-container-volume.jpg)
+![clone in container volume](images/clone-in-container-volume.jpg)
 
 The command will ask for a git URL, and you can copy/paste our git url there: `https://github.com/pnp/blog.git`. Following the prompts and hitting enter will start cloning the repository on your machine in a completely separated docker volume. It will also install Hugo, so you'll not need to do anything else after.
 
