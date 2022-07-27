@@ -2,11 +2,11 @@
 
 This area covers topics related to creating content in the community blog. We'll add more content as we evolve this blog, but here is what we have so far:
 
-## Preparing for your post
+## Preparing for your post 🤔
 
 We are looking for blog posts focusing on how to extend Microsoft 365 with custom-coded and low-code ways. Our audience spans a broad variety of developers and makers and we aim to empower them to build more with Microsoft 365. To prepare your post, it's a good idea to think about:
 
-- Who are you writing this for?
+- For whom are you writing this?
 - What is the use case/scenario for your solution?
 - Does your approach contain a sample/pattern, that is potentially reusable? Can you include it?
 
@@ -16,15 +16,15 @@ Once you covered this, you can think about everything that will make it easier f
 - Sample code
 - Example
 
-## Writing your post
+## Writing your post 📝
 
-This blog is backed by a GitHub repository and all contributions are done by Pull requests.
+This blog is backed by a GitHub repository and all contributions are done by pull requests.
 
-### Extensive guidance on how contributing works
+### Extensive guidance on how contributing works 
 
 If you feel like you need some more support with that, you can
 
-- Read the full [Contributing guide](https://github.com/pnp/blog/blob/main/CONTRIBUTING.md) (with step-bt-step instructions)
+- Read the full [Contributing guide](https://github.com/pnp/blog/blob/main/CONTRIBUTING.md) (with step-by-step instructions)
 - Sign up for our [Sharing is Caring](https://pnp.github.io/sharing-is-caring/) sessions, where we provide you with hands-on guidance on how to use GitHub, submit samples, contribute to documentation and more.
 
 ### tl;dr - how-to guidance for experienced GitHub users
@@ -39,9 +39,9 @@ If you are already familiar with GitHub, please follow this high-level overview:
 
 ```yml
 ---
-# this is the title
+# This is the title
 title: "this is the title of your blog post"
-# this is the publishing date of your article, usually this should match "now"
+# This is the publishing date of your article, usually this should match "now"
 date: 2022-04-25T08:40:00-04:00
 # This is your name
 author: "your Name"
@@ -52,9 +52,9 @@ categories: ["Community post"]
 # Link to the thumbnail image for the post
 images:
 - images/myImage.png
-# don't change
+# Don't change
 tags: []
-# don't change
+# Don't change
 type: "regular"
 draft: true
 ---
@@ -62,14 +62,14 @@ draft: true
 
 - Create a new folder `images` in your article’s folder. In the images folder you may save any image/graphic which may be used in your article
 
-## Publishing your post
+## Publishing your post 💪
 
 - Pull request your changes, targeting the `main` branch
 - A maintainer will review, so that your article is published soon
 
 If there are only minor changes necessary, like formatting or obvious typos, we will apply them and publish. In case there is some more extensive work to do still, a maintainer will request changes and help you resolve any issue.
 
-## Run Hugo locally
+## Run Hugo locally 🐨
 
 The Microsoft 365 Community blog uses Hugo, a static site generator.
 
@@ -78,6 +78,8 @@ The Microsoft 365 Community blog uses Hugo, a static site generator.
 If you're not familiar with the term: It's a tool that can generate a website by converting markdown files and combining them with a template. Using a static site generator means you don't need a Content Management System, a database or a webserver with all kinds of requirements. You can just write files in Markdown and host your files anywhere. Static sites load very fast, and it's a great experience writing content in easy-to learn Markdown.
 
 Now Markdown looks nice, but you never know for sure how it will be transformed without seeing it for yourself. If you want to know, you need to install and run Hugo locally.
+
+More about [Hugo](https://gohugo.io/documentation/).
 
 ### Installing Hugo on your PC
 
@@ -108,7 +110,7 @@ This string contains the version number and whether you've got the extended vers
 
 ### Using our devcontainer
 
-Installing Hugo on your system is OK if you don't mind. But maybe you have your own Hugo development going on, with separate versions of Hugo. Or maybe you don't like to install more programs, cluttering your system. It is possible to separate your contributions from the other stuff going on in your PC. This can be done using Docker. Using Docker is like running a VM on your PC, and being able to clean it up instantly if you're done. It's an advanced subject, but for the matter at hand you need three things:
+Installing Hugo on your system is OK if you don't mind. But maybe you have your own Hugo development going on, with separate versions of Hugo. Or maybe you don't like to install more programs, cluttering your system. It is possible to separate your contributions from the other stuff going on in your PC. This can be done using Docker. Using Docker is like running a VM on your PC, and being able to clean it up instantly when you're done. It's an advanced subject, but for the matter at hand you need three things:
 
 - [Docker](https://docs.docker.com/get-docker/)
 - [VS Code](https://code.visualstudio.com/download)
@@ -116,7 +118,7 @@ Installing Hugo on your system is OK if you don't mind. But maybe you have your 
 
 Once you have them all installed and Docker running, open a new VS Code window, open the Command Palette using `Ctrl + Shift + P` and search for the command _Clone repository in Container Volume_:
 
-![clone in container volume](images/clone-in-container-volume.jpg)
+![clone in container volume](https://user-images.githubusercontent.com/58668583/181236849-54b653fe-bc2e-48c0-abc3-cd34912d7e2c.jpg)
 
 The command will ask for a git URL, and you can copy/paste our git url there: `https://github.com/pnp/blog.git`. Following the prompts and hitting enter will start cloning the repository on your machine in a completely separated docker volume. It will also install Hugo, so you'll not need to do anything else after.
 
@@ -132,9 +134,10 @@ hugo server
 
 What this will do is build the site and start a server that will allow you to view the site using the URL `http://localhost:1313/blog/`. It will also configure a watcher, so any changes you make to md-files are instantly compiled. No need to hit F5 after, your browser window will be refreshed for you as well.
 
-![Running the blog locally](images/running-blog-locally-terminal.jpg)
+![running blog locally terminal](https://user-images.githubusercontent.com/58668583/181236925-d030ab92-76be-4ab0-a9d4-5e70e54d9bd3.jpg)
 
-## Guidance on formatting and how to write good instructions
+
+## Guidance on formatting and how to write good instructions 📚
 
 We collected some resources to improve your writing style
 
