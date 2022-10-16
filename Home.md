@@ -136,6 +136,15 @@ What this will do is build the site and start a server that will allow you to vi
 
 ![running blog locally terminal](https://user-images.githubusercontent.com/58668583/181236925-d030ab92-76be-4ab0-a9d4-5e70e54d9bd3.jpg)
 
+## ☝️ Note on Hugo build times... *and timeouts* 😱
+
+The site makes heavy use of [Hugo's image processing feature](https://gohugo.io/content-management/image-processing/) to resize all content images into multiple responsive sizes. These are used for content pages as well as the thumbnail cards of the articles used in rollup areas (homepage, tag/category list pages, 'recent posts' sidebar, etc).
+
+This process takes a long time and can time out when you build the site the very first time. If this happens, retry the build a few times. Hugo-generated images are saved to the **./resources/_gen/images/\*\*/\*.\*** folder. It might take 2-5 tries before the build works. The first build takes the longest... *possibly up to, or exceeding, 5 minutes*. In fact, our automated site builds can take 10-20 minutes.
+
+To be clear, **THIS IS EXPECTED**. 
+
+Once the files are generated, in future builds, Hugo will see the file is already present & not re-generate it, greatly reducing build times.
 
 ## Guidance on formatting and how to write good instructions 📚
 
