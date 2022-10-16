@@ -61,6 +61,10 @@ What this will do is build the site and start a server that will allow you to vi
 
 ![Running the blog locally](/images/running-blog-locally-terminal.jpg)
 
+## ☝️ Note on Hugo build times... and timeouts 😱
+
+Please see this note if your local builds are timing out: https://github.com/pnp/blog/wiki#%EF%B8%8F-note-on-hugo-build-times-and-timeouts-
+
 ## Need help? Have questions?
 
 Contact us! We'll help in any way we can.
